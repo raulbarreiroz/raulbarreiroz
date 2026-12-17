@@ -1,12 +1,12 @@
-# Raúl Barreiro
+# Edison Raúl Barreiro
 
-Software engineer building end-to-end learning labs by **role** and **seniority** — each public repo has `junior`, `semi-senior`, and `senior` branches with runnable projects and a `SETUP.md`.
+Software engineer based in Ecuador. My work spans backend and full-stack development, data engineering, process automation and software quality. I focus on translating business needs into maintainable software and data systems.
 
-**How to explore:** open a repo → switch branch → read `README.md` (goals) → follow `SETUP.md` (run/test).
+[Professional portfolio](https://raulbarreiroz.github.io/portfolio-design-lab/)
 
----
+## Engineering labs
 
-## Role labs
+Independent technical labs organized by role and engineering complexity. The junior, semi-senior and senior branches are learning and reference implementations; they describe the scope of each lab, not a claim of holding those roles professionally.
 
 | Role | Repo | Junior | Semi-senior | Senior |
 |------|------|--------|-------------|--------|
@@ -18,14 +18,10 @@ Software engineer building end-to-end learning labs by **role** and **seniority*
 | DevOps / SRE | [devops-sre-roles](https://github.com/raulbarreiroz/devops-sre-roles) | [VPS + Nginx](https://github.com/raulbarreiroz/devops-sre-roles/tree/junior) | [K8s + GitOps](https://github.com/raulbarreiroz/devops-sre-roles/tree/semi-senior) | [SLOs + Chaos + KEDA](https://github.com/raulbarreiroz/devops-sre-roles/tree/senior) |
 | QA / SDET | [qa-sdet-roles](https://github.com/raulbarreiroz/qa-sdet-roles) | [Playwright POM](https://github.com/raulbarreiroz/qa-sdet-roles/tree/junior) | [Framework + k6](https://github.com/raulbarreiroz/qa-sdet-roles/tree/semi-senior) | [Contracts + quality gates](https://github.com/raulbarreiroz/qa-sdet-roles/tree/senior) |
 
----
+Start with the default branch for the overview, then open a level branch and follow its SETUP.md. Some labs rely on mock adapters, synthetic data or external services; assess the implementation and prerequisites before running.
 
-## Stack snapshot
+## Technical focus
 
-`React` · `Node` · `Python` · `PostgreSQL` · `FastAPI` · `Kubernetes` · `Playwright` · `Airflow` / `Spark` · `RAG` / agents
+Python · TypeScript · SQL · React · APIs · PostgreSQL · data pipelines · automated testing · cloud and AI-assisted engineering
 
----
-
-## For recruiters
-
-Prefer **one role + one level** that matches the job (example: backend semi-senior → payment microservice). Each branch is self-contained and runnable from `SETUP.md`.
+My commercial projects and professional work are represented separately in the portfolio. The public repositories provide focused technical examples, not copies of proprietary client systems.
